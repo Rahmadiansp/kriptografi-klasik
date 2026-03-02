@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kriptografi Klasik</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Kriptografi Klasik</h1>
+            <p class="subtitle">Kalkulator untuk algoritma kriptografi klasik</p>
+        </header>
+
+        <main>
+            <div class="sidebar">
+                <ul class="cipher-list">
+                    <li><a href="#" data-cipher="caesar" class="active">Caesar Cipher</a></li>
+                    <li><a href="#" data-cipher="vigenere">Vigenere Cipher</a></li>
+                    <li><a href="#" data-cipher="playfair">Playfair Cipher</a></li>
+                    <li><a href="#" data-cipher="affine">Affine Cipher</a></li>
+                    <li><a href="#" data-cipher="hill">Hill Cipher</a></li>
+                    <li><a href="#" data-cipher="otp">One-Time Pad</a></li>
+                    <li><a href="#" data-cipher="rotor">Rotor Cipher</a></li>
+                </ul>
+            </div>
+
+            <div class="content">
+                <div id="cipher-container">
+                    <!-- Konten akan diisi oleh JavaScript -->
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="js/utils/helpers.js"></script>
+    <script src="js/ciphers/base-cipher.js"></script>
+    <script src="js/ciphers/caesar.js"></script>
+    <script src="js/ciphers/vigenere.js"></script>
+    <script src="js/ciphers/playfair.js"></script>
+    <script src="js/ciphers/affine.js"></script>
+    <script src="js/ciphers/hill.js"></script>
+    <script src="js/ciphers/otp.js"></script>
+    <script src="js/ciphers/rotor.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
